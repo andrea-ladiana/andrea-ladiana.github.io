@@ -39,6 +39,22 @@
             "end": "2026-05-22",
             "location": "Eurandom, Metaforum, 4th floor, Eindhoven, Netherlands",
             "description": "Workshop bringing together researchers on pattern formation and pattern recognition at the intersection of Applied Mathematics and Theoretical Physics."
+        },
+        {
+            "title": "5th Workshop of UMI Group: Mathematics for Artificial Intelligence and Machine Learning",
+            "url": "https://conference.unisalento.it/event/26/",
+            "start": "2027-01-27",
+            "end": "2027-01-29",
+            "location": "Campus Ecotekne, Università del Salento, Lecce, Italy",
+            "description": "Workshop on the connections between mathematics, artificial intelligence, and machine learning. Contributed talk: “Remembering Across the Senses: Hetero-Associative Neural Networks, from Hebb's Rule to Exponential Capacity”."
+        },
+        {
+            "title": "3rd Barcelona School of Non-Equilibrium Physics",
+            "url": "https://sites.google.com/view/bcnschoolnoneqphys2027",
+            "start": "2027-04-05",
+            "end": "2027-04-09",
+            "location": "Faculty of Physics, University of Barcelona, Barcelona, Spain",
+            "description": "School on advanced topics in non-equilibrium statistical physics, with a one-day mini-workshop for participants' talks."
         }
     ]
 }
